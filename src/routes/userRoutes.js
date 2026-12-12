@@ -10,4 +10,4 @@ userRoutes.delete('/:id', authMiddleware, userController.deletar);
 userRoutes.get('/', userController.selecionar);
 userRoutes.get('/:id', userController.selecionarPorId);
 
-export default userRoutes;
+export default userRoutes; 
