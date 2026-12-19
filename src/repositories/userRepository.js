@@ -30,7 +30,9 @@ const userRepository = {
         const sql = 'UPDATE users SET name = ?, email = ?, password = ? WHERE id = ?;';
         const resultado = await pool.execute(sql, [name.trim(), email.trim().toLowerCase(), password, userId]);
         return resultado[0];
-    }
+    },
+
 }
+
 
 export default userRepository;
